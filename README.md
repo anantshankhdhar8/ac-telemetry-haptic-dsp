@@ -2,7 +2,7 @@
 
 
 
-```markdown
+
 # Assetto Corsa Telemetry-to-Haptic DSP Engine
 
 A Software-in-the-Loop (SIL) Digital Signal Processing pipeline that reads live physics telemetry from *Assetto Corsa* and *Assetto Corsa Competizione* via Windows Shared Memory (`acpmf_physics`) and synthesizes low-latency sub-bass tactile waveforms (`35 Hz – 90 Hz`) in real time.
@@ -33,7 +33,7 @@ Instead of relying on dedicated tactile hardware (such as ButtKicker bass shaker
        ├──► [dashboard.py]       (Live 2-panel Matplotlib Oscilloscope @ ~20 FPS)
        └──► [CSV Flight Log]     (Downsampled ~17 Hz telemetry log -> analyze_session.py)
 
-```
+
 
 ---
 
