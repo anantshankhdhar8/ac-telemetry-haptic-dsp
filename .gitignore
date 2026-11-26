@@ -1,0 +1,3 @@
+telemetry_log_*.csv
+__pycache__/
+
